@@ -1,0 +1,5 @@
+num =20
+if({ num % 4==0} & {num %5 ==0}):
+    print(f"numis divisible")
+else:
+    print("num is not divisible")

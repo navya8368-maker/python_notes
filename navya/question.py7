@@ -1,0 +1,7 @@
+weight =int(input("enter weight"))
+if weight < 50:
+    print("the person is under weight")
+elif weight in range (50,80):  
+    print("the person is normal weight")
+else:
+    print("the person is over weight")     
